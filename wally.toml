@@ -1,6 +1,6 @@
 [package]
 name = "itsglyf/dataservicetyped"
-description = "Data handler and replication, now even better! (fork: Studio edit mode fix + ToVideSource)"
+description = "Data handler and replication, now even better! (itsglyf fork: UI Labs/edit-mode support, ToVideSource two-way Vide binding, type fixes)"
 version = "1.1.1"
 license = "MIT"
 authors = ["Leif Stout <leifstout@gmail.com>", "itsglyf"]
